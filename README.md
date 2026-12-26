@@ -1,0 +1,33 @@
+My skills:
+
+- Rust:
+  - hyper
+  - tokio / futures
+  - reqwest
+  - ffi
+  - clap
+  - gtk4 / libadwaita
+  - cargo
+- Java:
+  - Gradle
+  - Maven
+  - Android X
+  - Android Studio
+  - Spring
+  - BukkitMC
+  - JavaFX
+  - Lombok
+  - JNI
+- Linux:
+  - C (Kernel development)
+  - C++ (Standalone apps)
+  - Bash / POSIX sh
+  - Git
+  - SSH
+- Python:
+  - Flask
+  - asyncio
+  - requests
+  - tkinter / matplotlib
+- JavaScript / Node.js
+- PHP

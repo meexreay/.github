@@ -18,6 +18,7 @@ My skills:
   - JavaFX
   - Lombok
   - JNI
+  - Reflection API
 - Linux:
   - Docker + compose
   - KVM / QEMU

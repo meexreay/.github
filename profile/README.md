@@ -19,11 +19,17 @@ My skills:
   - Lombok
   - JNI
 - Linux:
+  - Docker + compose
+  - KVM / QEMU
   - C (Kernel development)
   - C++ (Standalone apps)
   - Bash / POSIX sh
+  - Nix package manager / NixOS
+  - XBPS / Void Linux
+  - Apt / Debian
   - Git
   - SSH
+  - FHS
 - Python:
   - Flask
   - asyncio
